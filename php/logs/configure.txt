@@ -1,0 +1,471 @@
+PHP Version: 8.6.0-dev
+
+snapshot: forcing --disable-security-flags shared
+snapshot: forcing codegen-arch on
+snapshot: forcing --disable-test-ini shared
+snapshot: forcing test-ini-ext-exclude on
+snapshot: forcing native-intrinsics on
+snapshot: forcing --disable-vs-link-compat shared
+snapshot: forcing apache2handler on
+snapshot: forcing apache2-4handler on
+snapshot: forcing cli-win32 on
+snapshot: forcing embed on
+snapshot: forcing phpdbg on
+snapshot: forcing phpdbgs on
+snapshot: forcing bz2 on
+snapshot: forcing curl on
+snapshot: forcing dba on
+snapshot: forcing qdbm on
+snapshot: forcing db on
+snapshot: forcing lmdb on
+snapshot: forcing dl-test on
+snapshot: forcing enchant on
+snapshot: forcing ffi on
+snapshot: forcing ftp on
+snapshot: forcing --without-libwebp shared
+snapshot: forcing --without-libavif shared
+snapshot: forcing gettext on
+snapshot: forcing gmp on
+snapshot: forcing mhash on
+snapshot: forcing ldap on
+snapshot: forcing oci8-11g on
+snapshot: forcing oci8-12c on
+snapshot: forcing odbc on
+snapshot: forcing openssl on
+snapshot: forcing openssl-argon2 on
+snapshot: forcing --without-pcre-jit shared
+snapshot: forcing shmop on
+snapshot: forcing sockets on
+snapshot: forcing sodium on
+snapshot: forcing sqlite3 on
+snapshot: forcing password-argon2 on
+snapshot: forcing sysvshm on
+snapshot: forcing tidy on
+snapshot: forcing zend-test on
+snapshot: forcing mbstring on
+snapshot: forcing mbregex on
+snapshot: forcing exif on
+snapshot: forcing fileinfo on
+snapshot: forcing intl on
+snapshot: forcing mysqli on
+snapshot: forcing --disable-opcache-jit shared
+snapshot: forcing pdo on
+snapshot: forcing pdo-dblib on
+snapshot: forcing pdo-mssql on
+snapshot: forcing pdo-firebird on
+snapshot: forcing pdo-mysql on
+snapshot: forcing pdo-odbc on
+snapshot: forcing pdo-pgsql on
+snapshot: forcing pdo-sqlite on
+snapshot: forcing pgsql on
+snapshot: forcing phar-native-ssl on
+snapshot: forcing snmp on
+snapshot: forcing soap on
+snapshot: forcing xsl on
+Saving configure options to config.nice.bat
+Checking for cl.exe ...  <in default path>
+  Detected compiler Visual C++ 2022
+  Detected x64 compiler
+Checking for link.exe ...  <in default path>
+Checking for nmake.exe ...  <in default path>
+Checking for lib.exe ...  <in default path>
+Checking for bison.exe ...  <in default path>
+  Detected bison version 3.3.2
+Checking for sed.exe ...  <in default path>
+Checking for re2c.exe ...  <in default path>
+  Detected re2c version 1.1.1
+Checking for zip.exe ...  <in default path>
+Checking for lemon.exe ...  <in default path>
+Checking for 7za.exe ...  <in default path>
+Checking for mc.exe ...  C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64
+Checking for mt.exe ...  C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64
+Enabling multi process build
+
+Build dir: C:\php-snap-build\obj-x64\nts-windows-vs17-x64\Release
+PHP Core:  php8.dll and php8.lib
+Checking for ML64.exe ...  <in default path>
+
+Enabling IPv6 support
+WARNING: Apache module requires an --enable-zts build of PHP on windows
+
+Enabling SAPI sapi\cgi
+Enabling SAPI sapi\cli
+Checking for library edit_a.lib;edit.lib ... <in deps path> \lib\edit_a.lib
+Checking for editline/readline.h ...  <in deps path> \include
+Enabling SAPI sapi\cli
+Enabling SAPI sapi\embed
+Enabling SAPI sapi\phpdbg
+Enabling SAPI sapi\phpdbg
+Enabling extension ext\bcmath
+Checking for library libbz2_a.lib;libbz2.lib ... <in deps path> \lib\libbz2_a.lib
+Checking for bzlib.h ...  <in deps path> \include
+Enabling extension ext\bz2 [shared]
+Enabling extension ext\calendar
+Checking for library oleaut32.lib ... <in LIB path> OleAut32.Lib
+Enabling extension ext\com_dotnet [shared]
+Checking for mscoree.h ...  <in default path>
+Enabling extension ext\ctype
+Checking for library libcurl_a.lib;libcurl.lib ... <in deps path> \lib\libcurl_a.lib
+Checking for curl/easy.h ...  <in deps path> \include
+Checking for library libcrypto.lib ... <in deps path> \lib\libcrypto.lib
+Checking for library libssl.lib ... <in deps path> \lib\libssl.lib
+Checking for library crypt32.lib ... <in LIB path> Crypt32.Lib
+Checking for openssl/ssl.h ...  <in deps path> \include
+Checking for library winmm.lib ... <in LIB path> WinMM.Lib
+Checking for library wldap32.lib ... <in LIB path> Wldap32.Lib
+Checking for library normaliz.lib ... <in LIB path> normaliz.lib
+Checking for library libssh2.lib ... <in deps path> \lib\libssh2.lib
+Checking for library nghttp2.lib ... <in deps path> \lib\nghttp2.lib
+Checking for library brotlidec.lib ... <in deps path> \lib\brotlidec.lib
+Checking for library brotlicommon.lib ... <in deps path> \lib\brotlicommon.lib
+Checking for library libzstd.lib ... <in deps path> \lib\libzstd.lib
+Enabling extension ext\curl [shared]
+Enabling extension ext\date
+Enabling extension ext\dba [shared]
+Checking for library libdb31s.lib;libdb61.lib ... <not found>
+WARNING: dba: db handlers not enabled; libraries and headers not found
+
+Checking for library qdbm_a.lib;qdbm.lib ... <in deps path> \lib\qdbm_a.lib
+Checking for depot.h ...  <in deps path> \include\qdbm
+Checking for library liblmdb_a.lib ... <in deps path> \lib\liblmdb_a.lib
+Checking for lmdb.h ...  <in deps path> \include
+Checking for library ntdll.lib ... <in LIB path> ntdll.lib
+Enabling extension ext\dl_test [shared]
+Checking for enchant.h ...  <in deps path> \include
+Checking for glib.h ...  <in deps path> \include\glib-2.0
+Checking for library libenchant2.lib ... <in deps path> \lib\libenchant2.lib
+Enabling extension ext\enchant [shared]
+Checking for ffi.h ...  <in deps path> \include
+Checking for library libffi.lib ... <in deps path> \lib\libffi.lib
+Enabling extension ext\ffi [shared]
+Enabling extension ext\ftp [shared]
+Checking for library libcrypto.lib ... <in deps path> \lib\libcrypto.lib
+Checking for library libssl.lib ... <in deps path> \lib\libssl.lib
+Checking for library crypt32.lib ... <in LIB path> Crypt32.Lib
+Checking for openssl/ssl.h ...  <in deps path> \include
+Enabling SSL support for ext\ftp
+Checking for library libjpeg_a.lib;libjpeg.lib ... <in deps path> \lib\libjpeg_a.lib
+Checking for library freetype_a.lib;freetype.lib ... <in deps path> \lib\freetype_a.lib
+Checking for ft2build.h ...  <in deps path> \include\freetype2
+Checking for library libpng_a.lib;libpng.lib ... <in deps path> \lib\libpng_a.lib
+Checking for gd.h ...  ext\gd\libgd
+Checking for png.h ...  <in deps path> \include\libpng16
+Checking for library libiconv_a.lib;libiconv.lib ... <in deps path> \lib\libiconv_a.lib
+Checking for iconv.h ...  <in deps path> \include
+Checking for zlib.h ...  <in deps path> \include
+Checking for library libXpm_a.lib ... <in deps path> \lib\libxpm_a.lib
+Checking for xpm.h ...  <in deps path> \include\X11
+Checking for library libwebp_a.lib ... <in deps path> \lib\libwebp_a.lib
+Checking for decode.h ...  <in deps path> \include\webp
+Checking for encode.h ...  <in deps path> \include\webp
+Checking for library avif_a.lib ... <in deps path> \lib\avif_a.lib
+Checking for library aom_a.lib ... <in deps path> \lib\aom_a.lib
+Checking for avif.h ...  <in deps path> \include\avif
+Checking for library User32.lib ... <in LIB path> User32.Lib
+Checking for library Gdi32.lib ... <in LIB path> Gdi32.Lib
+Enabling extension ext\gd [shared]
+Checking for library libintl_a.lib;libintl.lib ... <in deps path> \lib\libintl_a.lib
+Checking for libintl.h ...  <in deps path> \include
+Enabling extension ext\gettext [shared]
+Checking for library mpir_a.lib ... <in deps path> \lib\mpir_a.lib
+Checking for gmp.h ...  <in deps path> \include\mpir
+Enabling extension ext\gmp [shared]
+WARNING: mhash* functions are deprecated as of PHP 8.1.0
+
+Enabling extension ext\hash
+Checking for KeccakHash.h ...  ext/hash/sha3/generic64lc
+Checking for library libiconv_a.lib ... <in deps path> \lib\libiconv_a.lib
+Checking for iconv.h ...  <in deps path> \include
+Enabling extension ext\iconv
+Enabling extension ext\json
+Checking for ldap.h ...  <in deps path> \include\openldap
+Checking for lber.h ...  <in deps path> \include\openldap
+Checking for library libcrypto.lib ... <in deps path> \lib\libcrypto.lib
+Checking for library libssl.lib ... <in deps path> \lib\libssl.lib
+Checking for library crypt32.lib ... <in LIB path> Crypt32.Lib
+Checking for openssl/ssl.h ...  <in deps path> \include
+Checking for library oldap32_a.lib ... <in deps path> \lib\oldap32_a.lib
+Checking for library olber32_a.lib ... <in deps path> \lib\olber32_a.lib
+Checking for library libsasl.lib ... <in deps path> \lib\libsasl.lib
+Enabling extension ext\ldap [shared]
+Enabling extension ext\lexbor
+Checking for library libxml2_a_dll.lib;libxml2_a.lib ... <in deps path> \lib\libxml2_a_dll.lib
+Checking for libxml/parser.h ...  <in deps path> \include\libxml2
+Checking for libxml/tree.h ...  <in deps path> \include\libxml2
+Enabling extension ext\libxml
+Checking for oci.h ...  <not found>
+Checking for oci.h ...  <not found>
+WARNING: oci8-11g not enabled: Oracle Database client libraries or Oracle 11g Instant Client not found
+
+Checking for oci.h ...  <not found>
+Checking for oci.h ...  <not found>
+WARNING: oci8-12c not enabled: Oracle Database client libraries or Oracle Database 12c Instant Client not found
+
+Checking for oci.h ...  c:/php-snap-build/deps_aux/oracle/x64/instantclient_19_9/sdk\include
+Checking for library oci.lib ... ..\..\..\..\deps_aux\oracle\x64\instantclient_19_9\sdk\lib\msvc\oci.lib
+Enabling extension ext\oci8 (via ext\oci8_19) [shared]
+Checking for library odbc32.lib ... <in LIB path> odbc32.lib
+Checking for library odbccp32.lib ... <in LIB path> odbccp32.lib
+Checking for sql.h ...  <in default path>
+Checking for sqlext.h ...  <in default path>
+Enabling extension ext\odbc [shared]
+Checking for library libcrypto.lib ... <in deps path> \lib\libcrypto.lib
+Checking for library libssl.lib ... <in deps path> \lib\libssl.lib
+Checking for library crypt32.lib ... <in LIB path> Crypt32.Lib
+Checking for openssl/ssl.h ...  <in deps path> \include
+Enabling extension ext\openssl [shared]
+Enabling extension ext\pcre
+Enabling extension ext\random
+Checking for library edit_a.lib;edit.lib ... <in deps path> \lib\edit_a.lib
+Checking for editline/readline.h ...  <in deps path> \include
+Enabling extension ext\readline
+Enabling extension ext\reflection
+Enabling extension ext\shmop [shared]
+Checking for library ws2_32.lib ... <in LIB path> WS2_32.Lib
+Checking for library Iphlpapi.lib ... <in LIB path> iphlpapi.lib
+Enabling extension ext\sockets [shared]
+Checking for library libsodium.lib ... <in deps path> \lib\libsodium.lib
+Checking for sodium.h ...  <in deps path> \include
+Enabling extension ext\sodium [shared]
+Enabling extension ext\spl
+Checking for library libsqlite3.lib;libsqlite3_a.lib ... <in deps path> \lib\libsqlite3.lib
+Checking for sqlite3.h ...  <in deps path> \include
+Checking for sqlite3ext.h ...  <in deps path> \include
+Enabling extension ext\sqlite3 [shared]
+Checking for library argon2_a.lib;argon2.lib ... <in deps path> \lib\argon2_a.lib
+Checking for argon2.h ...  <in deps path> \include
+Checking for timelib_config.h ...  ext/date/lib
+Enabling extension ext\standard
+Enabling extension ext\sysvshm [shared]
+Checking for library libtidy_a.lib;tidy_a.lib ... <in deps path> \lib\tidy_a.lib
+Checking for tidy.h ...  <in deps path> \include
+Checking for tidybuffio.h ...  <in deps path> \include
+Enabling extension ext\tidy [shared]
+Enabling extension ext\tokenizer
+Enabling extension ext\zend_test [shared]
+Checking for library zlib_a.lib;zlib.lib ... <in deps path> \lib\zlib_a.lib
+Checking for zlib.h ...  <in deps path> \include
+Enabling extension ext\zlib
+Checking for libxml/parser.h ...  <in deps path> \include\libxml2
+Enabling extension ext\dom
+Checking for mbstring.h ...  <in default path>
+Enabling extension ext\mbstring [shared]
+Using bundled libmbfl...
+Checking for oniguruma.h ...  <in deps path> \include
+Checking for library onig_a.lib;libonig_a.lib ... <in deps path> \lib\onig_a.lib
+Enabling extension ext\exif [shared]
+Enabling extension ext\fileinfo [shared]
+Enabling extension ext\filter
+Checking for library icudt.lib ... <in deps path> \lib\icudt.lib
+Checking for library icuin.lib ... <in deps path> \lib\icuin.lib
+Checking for library icuio.lib ... <in deps path> \lib\icuio.lib
+Checking for library icuuc.lib ... <in deps path> \lib\icuuc.lib
+Checking for unicode/utf.h ...  <in deps path> \include
+Enabling extension ext\intl [shared]
+Checking for library icule.lib ... <not found>
+Checking for library iculx.lib ... <not found>
+Checking for library ws2_32.lib ... <in LIB path> WS2_32.Lib
+Enabling extension ext\mysqlnd
+Checking for zlib.h ...  <in deps path> \include
+Checking for library crypt32.lib ... <in LIB path> Crypt32.Lib
+Enabling extension ext\mysqli [shared]
+Enabling extension ext\opcache
+Checking for ir/ir.h ...  ext\opcache\jit
+Checking for capstone\capstone.h ...  <not found>
+Checking for capstone\capstone.h ...  <not found>
+Enabling extension ext\pdo
+Checking for library sybdb.lib ... <not found>
+WARNING: pdo_dblib not enabled, libraries or headers not found
+
+Checking for library sybdb.lib ... <not found>
+WARNING: pdo_mssql not enabled, libraries or headers not found
+
+Checking for library fbclient_ms.lib ... <in deps path> \lib\fbclient_ms.lib
+Checking for ibase.h ...  <in deps path> \include\interbase
+Checking for firebird\Interface.h ...  <in deps path> \include\interbase
+Enabling extension ext\pdo_firebird [shared]
+INFO: mysqlnd build
+Enabling extension ext\pdo_mysql [shared]
+Checking for oci.h ...  c:/php-snap-build/deps_aux/oracle/x64/instantclient_19_9/sdk\include
+Checking for library oci.lib ... ..\..\..\..\deps_aux\oracle\x64\instantclient_19_9\sdk\lib\msvc\oci.lib
+Enabling extension ext\pdo_oci [shared]
+Checking for OCIEnvCreate in oci.h ... OK
+Checking for OCIStmtFetch2 in ociap.h ... OK
+Checking for OCIEnvNlsCreate in ociap.h ... OK
+Checking for library odbc32.lib ... <in LIB path> odbc32.lib
+Checking for library odbccp32.lib ... <in LIB path> odbccp32.lib
+Checking for sql.h ...  <in default path>
+Checking for sqlext.h ...  <in default path>
+Enabling extension ext\pdo_odbc [shared]
+Checking for library libpq.lib ... <in deps path> \lib\libpq.lib
+Checking for libpq-fe.h ...  <in deps path> \include\libpq
+Enabling extension ext\pdo_pgsql [shared]
+Checking for library libsqlite3.lib;libsqlite3_a.lib ... <in deps path> \lib\libsqlite3.lib
+Checking for sqlite3.h ...  <in deps path> \include
+Checking for sqlite3ext.h ...  <in deps path> \include
+Enabling extension ext\pdo_sqlite [shared]
+Checking for library libpq.lib ... <in deps path> \lib\libpq.lib
+Checking for libpq-fe.h ...  <in deps path> \include\libpq
+Enabling extension ext\pgsql [shared]
+AC_DEFINE[HAVE_PG_RESULT_MEMORY_SIZE]=1: is already defined to 1
+Enabling extension ext\phar
+Checking for library libeay32st.lib ... <not found>
+WARNING: Could not enable native OpenSSL support in Phar
+
+Enabling extension ext\session
+Checking for libxml/tree.h ...  <in deps path> \include\libxml2
+Enabling extension ext\simplexml
+Checking for snmp.h ...  <in default path>
+Checking for library libcrypto.lib ... <in deps path> \lib\libcrypto.lib
+Checking for library libssl.lib ... <in deps path> \lib\libssl.lib
+Checking for library crypt32.lib ... <in LIB path> Crypt32.Lib
+Checking for openssl/ssl.h ...  <in deps path> \include
+Checking for library netsnmp.lib ... <in deps path> \lib\netsnmp.lib
+Enabling extension ext\snmp [shared]
+Checking for libxml/parser.h ...  <in deps path> \include\libxml2
+Checking for libxml/tree.h ...  <in deps path> \include\libxml2
+Enabling extension ext\soap [shared]
+Enabling extension ext\uri
+Checking for libxml/parser.h ...  <in deps path> \include\libxml2
+Checking for libxml/tree.h ...  <in deps path> \include\libxml2
+Enabling extension ext\xml
+Checking for libxml/parser.h ...  <in deps path> \include\libxml2
+Checking for libxml/tree.h ...  <in deps path> \include\libxml2
+Enabling extension ext\xmlreader
+Checking for libxml/xmlwriter.h ...  <in deps path> \include\libxml2
+Enabling extension ext\xmlwriter
+Checking for libxml/tree.h ...  <in deps path> \include\libxml2
+Checking for library libxslt_a.lib ... <in deps path> \lib\libxslt_a.lib
+Checking for library libexslt_a.lib ... <in deps path> \lib\libexslt_a.lib
+Checking for libxslt\xslt.h ...  <in deps path> \include
+Checking for libexslt\exslt.h ...  <in deps path> \include
+Enabling extension ext\xsl [shared]
+Checking for zip.h ...  <in deps path> \include
+Checking for zipconf.h ...  <in deps path> \include
+Checking for library libzip.lib ... <not found>
+Checking for library libzip_a.lib ... <in deps path> \lib\libzip_a.lib
+Checking for library libbz2_a.lib ... <in deps path> \lib\libbz2_a.lib
+Checking for library zlib_a.lib ... <in deps path> \lib\zlib_a.lib
+Checking for library liblzma_a.lib ... <in deps path> \lib\liblzma_a.lib
+Enabling extension ext\zip [shared]
+
+Creating build dirs...
+Generating files...
+Regenerating C:\php-snap-build\obj-x64\nts-windows-vs17-x64\Release\tmp-php.ini ...
+Generating Makefile
+Generating main/internal_functions.c
+Generating main/config.w32.h
+Generating phpize
+Done.
+
+
+
+Enabled extensions:
+-------------------------
+| Extension    | Mode   |
+-------------------------
+| bcmath       | static |
+| bz2          | shared |
+| calendar     | static |
+| com_dotnet   | shared |
+| ctype        | static |
+| curl         | shared |
+| date         | static |
+| dba          | shared |
+| dl_test      | shared |
+| dom          | static |
+| enchant      | shared |
+| exif         | shared |
+| ffi          | shared |
+| fileinfo     | shared |
+| filter       | static |
+| ftp          | shared |
+| gd           | shared |
+| gettext      | shared |
+| gmp          | shared |
+| hash         | static |
+| iconv        | static |
+| intl         | shared |
+| json         | static |
+| ldap         | shared |
+| lexbor       | static |
+| libxml       | static |
+| mbstring     | shared |
+| mysqli       | shared |
+| mysqlnd      | static |
+| oci8_19      | shared |
+| odbc         | shared |
+| openssl      | shared |
+| pcre         | static |
+| pdo          | static |
+| pdo_firebird | shared |
+| pdo_mysql    | shared |
+| pdo_oci      | shared |
+| pdo_odbc     | shared |
+| pdo_pgsql    | shared |
+| pdo_sqlite   | shared |
+| pgsql        | shared |
+| phar         | static |
+| random       | static |
+| readline     | static |
+| reflection   | static |
+| session      | static |
+| shmop        | shared |
+| simplexml    | static |
+| snmp         | shared |
+| soap         | shared |
+| sockets      | shared |
+| sodium       | shared |
+| spl          | static |
+| sqlite3      | shared |
+| standard     | static |
+| sysvshm      | shared |
+| tidy         | shared |
+| tokenizer    | static |
+| uri          | static |
+| xml          | static |
+| xmlreader    | static |
+| xmlwriter    | static |
+| xsl          | shared |
+| zend_test    | shared |
+| zip          | shared |
+| zlib         | static |
+-------------------------
+
+
+Enabled Zend extensions:
+----------------------
+| Extension | Mode   |
+----------------------
+| opcache   | static |
+----------------------
+
+
+Enabled SAPI:
+-------------
+| Sapi Name |
+-------------
+| cgi       |
+| cli       |
+| cli_win32 |
+| embed     |
+| phpdbg    |
+| phpdbgs   |
+-------------
+
+
+-----------------------------------------
+|                     |                 |
+-----------------------------------------
+| Build type          | Release         |
+| Thread Safety       | No              |
+| Compiler            | Visual C++ 2022 |
+| Target Architecture | x64             |
+| Host Architecture   | x64             |
+| Optimization        | PGO disabled    |
+| Native intrinsics   | SSE2            |
+| Static analyzer     | disabled        |
+-----------------------------------------
+
+
+Type 'nmake snap' to build a PHP snapshot
